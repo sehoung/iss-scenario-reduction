@@ -31,7 +31,7 @@ Here ν is the annual rate of UCERF3 earthquakes in the rupture box.
 ## Install
 
 ```bash
-git clone https://github.com/<user>/iss-scenario-reduction.git
+git clone https://github.com/sehoung/iss-scenario-reduction.git
 cd iss-scenario-reduction
 pip install -e .
 ```
@@ -116,4 +116,4 @@ If you use this code, please cite the paper above.
 
 ## License
 
-MIT. UCERF3 data: Field et al. (2014, 2015), distributed with OpenSHA.
+BSD 3-Clause (see LICENSE). UCERF3 data: Field et al. (2014, 2015), distributed with OpenSHA.

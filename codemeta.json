@@ -1,0 +1,19 @@
+{
+    "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+    "type": "SoftwareSourceCode",
+    "name": "iss-scenario-reduction: Optimal Sampling-based Scenario Reduction for Regional Seismic Risk",
+    "description": "Optimal sampling-based (importance + stratified sampling, ISS) earthquake scenario reduction for regional seismic risk. Reduces the earthquake scenarios that drive the risk of a spatially distributed portfolio to a small set of weighted damage maps that reproduce the portfolio's loss curve.",
+    "version": "1.1.1",
+    "dateCreated": "2026-12-10",
+    "datePublished": "2026-12-10",
+    "license": "https://spdx.org/licenses/BSD-3-Clause",
+    "codeRepository": "https://github.com/sehoung/iss-scenario-reduction",
+    "programmingLanguage": "Python",
+    "runtimePlatform": "Python >= 3.10",
+    "softwareRequirements": ["numpy", "scipy", "pandas", "pyarrow", "numba", "scikit-learn", "matplotlib"],
+    "keywords": ["regional seismic risk", "scenario reduction", "importance sampling", "stratified sampling", "loss estimation", "UCERF3"],
+    "author": [
+        {"type": "Person", "givenName": "Soungeil", "familyName": "Houng", "email": "shoung@berkeley.edu"},
+        {"type": "Person", "givenName": "Luis", "familyName": "Ceferino"}
+    ]
+}
