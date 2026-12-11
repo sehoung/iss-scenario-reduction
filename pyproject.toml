@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iss-scenario-reduction"
+version = "0.1.0"
+description = "Optimal sampling-based (importance + stratified sampling) earthquake scenario reduction for regional seismic risk"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["numpy", "scipy", "pandas", "pyarrow", "numba", "scikit-learn", "matplotlib"]
+
+[tool.setuptools.packages.find]
+include = ["iss_scenario_reduction*"]
+
+[tool.setuptools.package-data]
+"iss_scenario_reduction.ucerf3" = ["data/*"]

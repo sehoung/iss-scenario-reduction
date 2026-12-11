@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+_build/
+examples/scenarios.csv
+examples/loss_curve.png
+*.pkl
+*.npz
+!iss_scenario_reduction/ucerf3/data/*.npz
+results_paper/
